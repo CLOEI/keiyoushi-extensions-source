@@ -7118,6 +7118,27 @@
         ]
       },
       {
+        "name": "NHentai.net",
+        "packageName": "eu.kanade.tachiyomi.extension.all.nhentai",
+        "resources": {
+          "apkUrl": "https://github.com/CLOEI/keiyoushi-extensions-source/releases/download/18d226c/tachiyomi-all.nhentai-v1.6.1.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/CLOEI/keiyoushi-extensions-source@main/src/all/nhentai/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/CLOEI/keiyoushi-extensions-source/releases/download/18d226c/tachiyomi-all.nhentai-v1.6.1.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106001",
+        "versionName": "1.6.1",
+        "contentWarning": "CONTENT_WARNING_NSFW",
+        "sources": [
+          {
+            "id": "8026778878849051794",
+            "name": "NHentai.net",
+            "language": "all",
+            "homeUrl": "https://nhentai.net"
+          }
+        ]
+      },
+      {
         "name": "nHentai.com (unoriginal)",
         "packageName": "eu.kanade.tachiyomi.extension.all.nhentaicom",
         "resources": {
