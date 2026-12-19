@@ -95,8 +95,15 @@ for info_file in ARTIFACTS_DIR.glob("**/keiyoushi-source-info.json"):
     # independent, see ComputeContentHashTask) or the versionCode changed.
     content_hash = info["contentHash"]
     remote_ext = remote_extensions.get(package_name)
+    # Extensions carried over from another repo's index (e.g. after forking) point at
+    # releases that don't exist on this repo, so they must be rebuilt and re-uploaded.
+    uses_foreign_url = (
+        remote_ext is not None
+        and not remote_ext.resources.apkUrl.startswith(f"{RELEASE_BASE_URL}/")
+    )
     changed = (
         remote_ext is None
+        or uses_foreign_url
         or remote_ext.versionCode != info["versionCode"]
         or release_assets.get(package_name) != content_hash
     )
